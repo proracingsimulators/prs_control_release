@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "alphaTag": "v0.19.9839.36532-alpha",
+  "benchmark": "v0.19.9839.36532-alpha_20261210-134732.bench.json",
+  "report": "evaluate_v0.19.9839.36532-alpha_20261210-134732.md",
+  "passed": true,
+  "submodules": {
+    "prs_service": {
+      "commit": "5442e31a1f9039d609dc8614177d79d9397794e1",
+      "tree": "627506c7f173913ed5a2d1de9dc2692e7934f925"
+    },
+    "prs_app_wpf": {
+      "commit": "1dc2b8594b8d334ca352e888c46b3ff9f6e9c776",
+      "tree": "144b9498e1be8283f65d843213465dc20f2555a1"
+    }
+  },
+  "toolVersion": "0.8.473+5442e31a1f",
+  "publishedBy": "wjsan",
+  "publishedAt": "2026-12-10T14:47:36.9184625-03:00"
+}
